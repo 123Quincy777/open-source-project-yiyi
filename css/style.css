@@ -1,0 +1,42 @@
+html,
+body {
+    height: 100%;
+    padding: 0;
+    margin: 0;
+    background: rgb(0, 0, 0);
+    overflow: hidden;
+}
+
+canvas {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+}
+
+#matrix-canvas {
+    z-index: 1;
+}
+
+#pinkboard {
+    z-index: 2;
+}
+
+#message {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    margin-top: -75px;
+    margin-left: -100px;
+    z-index: 3;
+    pointer-events: none;
+}
+
+#message h4 {
+    font-family: "STKaiti", "KaiTi", serif;
+    font-size: 40px;
+    color: #f584b7;
+    position: relative;
+    top: -70px;
+    left: -65px;
+    text-shadow: 0 0 12px rgba(245, 132, 183, 0.8);
+}
